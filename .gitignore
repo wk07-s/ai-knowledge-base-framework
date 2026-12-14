@@ -1,0 +1,19 @@
+# 生成层（由 kb.py index 产出，不入库）
+.index/
+图谱.html
+changelog.md
+
+# 工具内部 / 临时文件
+.workbuddy/
+.trae/
+__pycache__/
+*.pyc
+
+# 备份
+.backup*/
+*.bak
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
